@@ -14,10 +14,10 @@ I value clean code, consistency, and learning through practical projects. My goa
 ## Technical Skills  
 
 **Languages:**  
-HTML, CSS, JavaScript, C, C++  
+HTML, CSS, JavaScript, C, python 
 
 **Frontend:**  
-React JS, Bootstrap  
+React JS
 
 **Tools & Technologies:**  
 Git, GitHub, Visual Studio Code  
